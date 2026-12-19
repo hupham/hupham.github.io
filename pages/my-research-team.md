@@ -38,7 +38,7 @@ Currently, Professor, University Versailles St-Quentin-en-Yvelines
 
 - [Thomas LIM](http://www.ensiie.fr/~thomas.lim/)
 
-Currently, Associate Professor, ENSIEE Evry
+Currently, Quant, CA-CIB
 
 - [Salvatore FEDERICO](https://sites.google.com/view/salvatorefederico/home-page)
 
