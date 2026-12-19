@@ -1,2 +1,2 @@
-# -hupham.github.io
+# hupham.github.io
 Personal academic website
