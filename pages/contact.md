@@ -1,21 +1,29 @@
 # Contact
 
-Mail address
+## Email & phone
 
-CMAP, Ecole Polytechnique
+[huyen.pham@polytechnique.edu](mailto:huyen.pham@polytechnique.edu)
 
+[+33 (0)1 69 33 45 81](tel:+33169334581)
+
+## Postal address
+
+Centre de Mathématiques Appliquées (CMAP)
+École polytechnique
 Route de Saclay
+91128 Palaiseau Cedex, France
 
-91128 Palaiseau, Cedex, France
+## Office & directions
 
-Office: 30 08 B (second floor, Aile 0)
-
-Phone: +33 (0)1 69 33 45 81
-
-Email: huyen.pham at polytechnique.edu
-
-[ResearchGate](https://www.researchgate.net/profile/Huyen-Pham-18), [LinkedIn](https://www.linkedin.com/in/huy%C3%AAn-pham-34216842/), [GitHub](https://github.com/hupham), [Google Scholar](https://scholar.google.com/citations?user=MZNxzRYAAAAJ&hl=fr)
+**Office 30 08 B** · Aile 0, second floor
 
 @image 1
 
-[Site Access](https://www.polytechnique.edu/map/)
+[Open interactive campus map →](https://www.polytechnique.edu/map/)
+
+## Academic & professional profiles
+
+[Google Scholar](https://scholar.google.com/citations?user=MZNxzRYAAAAJ&hl=fr)
+[ResearchGate](https://www.researchgate.net/profile/Huyen-Pham-18)
+[GitHub](https://github.com/xuanhuyenpham)
+[LinkedIn](https://www.linkedin.com/in/huy%C3%AAn-pham-34216842/)
