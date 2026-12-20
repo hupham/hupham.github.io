@@ -20,7 +20,7 @@ Isaac Newton Institute, Cambridge, UK
 Toronto, Canada
 @home
 
-## Busan Conference on Mathematical Finance and Related Topics
+## [Busan Conference on Mathematical Finance and Related Topics](https://mf-conference-korea.github.io/2027-busan/)
 2027-05-31 / 2027-06-03
 Busan, South Korea
 
