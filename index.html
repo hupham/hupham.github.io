@@ -6453,4 +6453,22 @@ async function highlights(){
 highlights()
 
 window.addEventListener('hashchange',updatePage);show();updatePage()
+</script><script>
+(async function homeSettings() {
+  try {
+    const response = await fetch('pages/setting.md', {cache:'no-cache'});
+    if (!response.ok) return;
+    const source = await response.text();
+    for (const [,key,value] of source.matchAll(/^- *(Logo X|Logo CMAP|Photo) *= *(\d+)[ \t]*\r?$/gm)) {
+      const size = Number(value);
+      if (key === 'Photo') {
+        if (size >= 100 && size <= 350)
+          document.querySelector('#home .hero > img').style.maxWidth = size + 'px';
+      } else if (size >= 24 && size <= 140) {
+        const img = document.querySelectorAll('#home .logos img')[key === 'Logo X' ? 0 : 1];
+        Object.assign(img.style, {height:size+'px', width:size*1.25+'px', maxHeight:'none', maxWidth:'100%'});
+      }
+    }
+  } catch { /* Keep the original layout if settings cannot be loaded. */ }
+})();
 </script></html>
