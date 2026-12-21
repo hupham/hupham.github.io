@@ -12,7 +12,7 @@ Pour la photo, choisis une largeur maximale de 100 à 350. Sur téléphone, la p
 ## Responsibilities
 
 - Logos Responsibilities = 150
-- Logo BFS = 170
+- Logo BFS = 160
 
 Logo BFS règle la largeur du logo seul en pixels, de 110 à 234.
 Logos Responsibilities règle les autres logos en pourcentage, de 50 à 150.
