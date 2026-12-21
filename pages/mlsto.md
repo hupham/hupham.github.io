@@ -23,70 +23,70 @@
 
 ## Syllabus
 
-This course presents recent developments at the interface between stochastic control and machine learning. The emphasis is on continuous time and on financial applications. It follows three threads:
-
-- learning to control when the model is known but high-dimensional;
-- learning to control when the model is unknown (reinforcement learning);
-- generative modeling seen as a stochastic control problem on probability laws.
+How can we control a high-dimensional system when its dynamics are known? What changes when we must learn those dynamics from data? How can control methods generate new paths with a prescribed distribution? We study these questions in continuous time, with applications to finance.
 
 ## Part I: Foundations
 
-### Introduction to stochastic control and machine learning
+### Stochastic control and machine learning
 - Overview of stochastic control
-- ML meets stochastic control
+- Learning algorithms for stochastic control
 - Applications: finance, energy systems, robotics
 
-### Basics of Reinforcement learning (RL)
+### Reinforcement learning fundamentals
 - Fundamental concepts: MDP, value functions, Bellman equation
 - Value-based and policy-based algorithms
-- Transition to continuous-time RL: limitations of discrete time framework
+- Transition to continuous-time RL: limitations of discrete-time models
 
-### Continuous time stochastic control RL
+### Randomized control in continuous time
 - Control with randomized policies
 - HJB with entropy regularizer
 - Gibbs measure for the optimal randomized policy
 
+### References
+- **Reinforcement Learning: An Introduction** — Sutton, Barto · 2nd edition, MIT Press, 2018
+- **Reinforcement learning in continuous time and space: a stochastic control approach** — Wang, Zariphopoulou, Zhou · JMLR, 2020, 21, 1-34
+- **Recent advances in reinforcement learning in finance** — Hambly, Xu, Yang · 2021, [arXiv:2112.04553](https://arxiv.org/abs/2112.04553)
+
 ## Part II: Machine learning techniques for control
 
-### Neural networks algorithms for PDEs and HJB equations
-- Deep Galerkin and physics-informed NN
-- Deep BSDE
+### Neural methods for PDEs and HJB equations
+- Deep Galerkin and physics-informed neural networks
+- Deep BSDE methods
 - Deep backward dynamic programming scheme
 
-### Policy gradient methods in continuous time
+### Policy gradients in continuous time
 - Policy gradient representation
-- Actor/critic algorithms
+- Actor–critic algorithms
 
-### Q-learning and approximations in continuous time
+### Continuous-time Q-learning
 - q-learning and Hamiltonian function
-- q-learning actor/critic algorithms
+- q-learning actor–critic algorithms
+
+### References
+- **Solving high-dimensional partial differential equations using deep learning** — Han, Jentzen, E · PNAS, 2018
+- **Deep backward schemes for high-dimensional nonlinear PDEs** — Huré, Pham, Warin · Math. Comp., 2020
+- **Neural networks-based algorithms for stochastic control and PDEs** — Germain, Pham, Warin · 2023, Machine learning and data sciences for financial markets: a guide to contemporary practices, CUP, eds. A. Capponi and C-A. Lehalle
+- **q-Learning in continuous time** — Jia, Zhou · 2023, JMLR
 
 ## Part III: Generative modeling and stochastic control
 
-### Fundamentals of Schrödinger bridge (SB) and connection to optimal transport/control
-- Introduction to SB
+### Schrödinger bridges and optimal transport
+- The Schrödinger bridge (SB) problem
 - Solution to SB, Schrödinger system and Sinkhorn algorithm
 
-### SB as generative model
+### Generative models for time series
 - Deep generative learning
 - Optimal interpolation for time series
 
-### Generative modeling by McKean–Vlasov control
+### McKean–Vlasov control and generative modeling
 - From hard to soft constraints on laws
 - Calculus on Wasserstein space: flat and Lions derivatives, maximum mean discrepancy (MMD)
 - Pontryagin maximum principle for McKean–Vlasov control
 - Generation with soft MMD constraints on path laws: adjoint equation with jumps, sample-based solver; financial time series (Deep-MKV-TS)
 
-## References
-- Chen, Georgiou, Pavon, Stochastic control liaisons: Richard Sinkhorn meets Gaspard Monge on a Schrödinger bridge, 2021, SIAM Review, 63(2).
-- De Bortoli, Thornton, Hen, Doucet: Diffusion Schrödinger bridge with applications to score-based generative modeling, 2021, NeurIPS
-- El Boustany, Mekkaoui, Hafsi, Alouadi, Pham: Learning generative dynamics with soft path-law constraints: a McKean–Vlasov FBSDE approach, arXiv:2605.08928.
-- Germain, Pham, Warin: Neural networks-based algorithms for stochastic control and PDEs, 2023, Machine learning and data sciences for financial markets: a guide to contemporary practices, CUP, eds. A. Capponi and C-A. Lehalle.
-- Hambly, Xu, Yang: Recent advances in Reinforcement learning in finance, 2021, arXiv:2112.04553
-- Hamdouche, Henry-Labordère, Pham: Generative modeling for time series via Schrödinger bridge, 2026, Journal of Machine Learning Research (JMLR)
-- Han, Jentzen, E: Solving high-dimensional partial differential equations using deep learning, PNAS, 2018.
-- Huré, Pham, Warin: Deep backward schemes for high-dimensional nonlinear PDEs, Math. Comp., 2020.
-- Jia, Zhou: q-Learning in continuous time, 2023, JMLR
-- Sutton, Barto: Introduction to reinforcement learning, 2nd edition, 2016.
-- Wang, Jiao, Xu, Wang, Yang: Deep generative learning via Schrödinger bridge, ICML, 2021.
-- Wang, Zariphopoulou, Zhou: Reinforcement learning in continuous time and space: a stochastic control approach, JMLR, 2020, 21, 1-34
+### References
+- **Stochastic control liaisons: Richard Sinkhorn meets Gaspard Monge on a Schrödinger bridge** — Chen, Georgiou, Pavon · 2021, SIAM Review, 63(2)
+- **Deep generative learning via Schrödinger bridge** — Wang, Jiao, Xu, Wang, Yang · ICML, 2021
+- **Diffusion Schrödinger bridge with applications to score-based generative modeling** — De Bortoli, Thornton, Heng, Doucet · 2021, NeurIPS
+- **Generative modeling for time series via Schrödinger bridge** — Hamdouche, Henry-Labordère, Pham · 2026, Journal of Machine Learning Research (JMLR)
+- **Learning generative dynamics with soft path-law constraints: a McKean–Vlasov FBSDE approach** — El Boustany, Mekkaoui, Hafsi, Alouadi, Pham · 2026, [arXiv:2605.08928](https://arxiv.org/abs/2605.08928)
