@@ -12,7 +12,7 @@ Our Master’s programme in Probability and Finance (Sorbonne Université & Éco
 
 École polytechnique and Bank of America launched the AIDA-F research chair, *Artificial Intelligence and Market Data for Quantitative Finance*. The chair brings together researchers working on artificial intelligence, financial market data and quantitative finance.
 
-[Launch event]([https://portail.polytechnique.edu/aida_f/evenements/lancement-de-la-chaire-aida-f](https://www.polytechnique.edu/actualites/lecole-polytechnique-et-bank-america-lancent-une-chaire-de-recherche-en-intelligence-artificielle-0)) · [Research programme](https://portail.polytechnique.edu/aida_f/la-chaire/presentation)
+[Launch event]([https://portail.polytechnique.edu/aida_f/evenements/lancement-de-la-chaire-aida-f](https://www.polytechnique.edu/actualites/lecole-polytechnique-et-bank-america-lancent-une-chaire-de-recherche-en-intelligence-artificielle-0) · [Research programme](https://portail.polytechnique.edu/aida_f/la-chaire/presentation)
 
 ## President of the Bachelier Finance Society
 
