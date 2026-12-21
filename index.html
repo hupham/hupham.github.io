@@ -6337,6 +6337,16 @@ function render(a,md,older){
  if(a.id==='cv')md=md.replace(/^(Affiliations|Professional experience|Awards and Distinctions|Selected presentations|Education and academic degrees)$/gm,'## $1').replace('-[Louis','- [Louis').replace('Professor- ENSAE','Professor, ENSAE')
  s.innerHTML=safe(md)
  if(a.id==='home'){
+ const heading=Array.from(s.querySelectorAll('h2')).find(h=>h.textContent.trim()==='Introduction')
+ if(heading){
+ const box=document.createElement('div')
+ while(heading.nextElementSibling&&!heading.nextElementSibling.matches('h1,h2'))box.append(heading.nextElementSibling)
+ heading.remove()
+ if(box.textContent.trim()){
+ if(box.childElementCount===1&&box.firstElementChild.matches('p'))box.firstElementChild.replaceWith(...box.firstElementChild.childNodes)
+ a.querySelector('.intro').replaceChildren(...box.childNodes)
+ }
+ }
  const ps=s.querySelectorAll('p')
  if(ps.length>=2){a.querySelector('small').textContent=ps[0].textContent;a.querySelector('h1').textContent=s.querySelector('h1').textContent;a.querySelector('.hero p').innerHTML=Array.from(ps).slice(1).map(x=>x.innerHTML).join('<br>');a.querySelector('h4').textContent=s.querySelector('h2')?.textContent||'Research topics'}
  return
