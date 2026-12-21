@@ -11,6 +11,6 @@ Pour la photo, choisis une largeur maximale de 100 à 350. Sur téléphone, la p
 
 ## Responsibilities
 
-- Logos Responsibilities = 130
+- Logos Responsibilities = 150
 
 Taille en pourcentage, de 50 à 150. La taille initiale correspond à 100.
