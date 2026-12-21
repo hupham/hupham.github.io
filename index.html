@@ -13,7 +13,7 @@ article.bib{max-width:1120px}.bib table{font-size:15px;line-height:1.55}.bib tab
 .acad h2{font:normal 1.55rem Georgia,serif;color:#145552;margin:1.6em 0 .6em}
 .acad .course,.acad .role{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:1.3rem 0;border-top:1px solid #cedbd7}
 .acad .role{grid-template-columns:1fr auto;align-items:center}
-.acad .role img{width:95px;height:78px;object-fit:contain;margin:0}
+.acad .role img{width:calc(95px * var(--roles-scale,1));height:calc(78px * var(--roles-scale,1));object-fit:contain;margin:0}
 .acad .when{color:#974123;font-weight:600;font-size:.92rem;padding-top:.28rem}
 .acad .course p,.acad .role p,.acad .projectCard p{margin:0 0 .3em}
 .acad .courseName p,.acad .role p:first-child a,.acad .projectCard>a{font:normal 1.36rem/1.35 Georgia,serif;color:#142e43}
@@ -25,7 +25,7 @@ article.bib{max-width:1120px}.bib table{font-size:15px;line-height:1.55}.bib tab
 .acad .paths a{font-weight:600}
 .acad .projectCard p{margin:.5em 0 0}
 .acad .course[hidden],.acad .period[hidden]{display:none}
-@media(max-width:600px){.acad .course{grid-template-columns:1fr;gap:.3em}.acad .role img{width:62px}.acad .filterbar{font-size:.8rem;gap:.5em}}
+@media(max-width:600px){.acad .course{grid-template-columns:1fr;gap:.3em}.acad .role img{width:calc(62px * var(--roles-scale,1))}.acad .filterbar{font-size:.8rem;gap:.5em}}
 .shelf .volumes{margin-top:1.75rem}
 .shelf .volume:not([hidden]){display:grid;grid-template-columns:104px 1fr;gap:1.6rem;align-items:start;border-top:1px solid #cddbd6;padding:1.6rem 0}
 .shelf .volume img{width:100%;height:auto;max-height:160px;object-fit:contain;margin:.35rem 0 0;box-shadow:0 3px 9px #102e421c;border-radius:2px}
@@ -6459,9 +6459,12 @@ window.addEventListener('hashchange',updatePage);show();updatePage()
     const response = await fetch('pages/setting.md', {cache:'no-cache'});
     if (!response.ok) return;
     const source = await response.text();
-    for (const [,key,value] of source.matchAll(/^- *(Logo X|Logo CMAP|Photo) *= *(\d+)[ \t]*\r?$/gm)) {
+    for (const [,key,value] of source.matchAll(/^- *(Logo X|Logo CMAP|Photo|Logos Responsibilities) *= *(\d+)[ \t]*\r?$/gm)) {
       const size = Number(value);
-      if (key === 'Photo') {
+      if (key === 'Logos Responsibilities') {
+        if (size >= 50 && size <= 150)
+          document.documentElement.style.setProperty('--roles-scale', String(size / 100));
+      } else if (key === 'Photo') {
         if (size >= 100 && size <= 350)
           document.querySelector('#home .hero > img').style.maxWidth = size + 'px';
       } else if (size >= 24 && size <= 140) {
