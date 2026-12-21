@@ -88,5 +88,5 @@ How can we control a high-dimensional system when its dynamics are known? What c
 - **Stochastic control liaisons: Richard Sinkhorn meets Gaspard Monge on a Schrödinger bridge** — Chen, Georgiou, Pavon · 2021, SIAM Review, 63(2)
 - **Deep generative learning via Schrödinger bridge** — Wang, Jiao, Xu, Wang, Yang · ICML, 2021
 - **Diffusion Schrödinger bridge with applications to score-based generative modeling** — De Bortoli, Thornton, Heng, Doucet · 2021, NeurIPS
-- **Generative modeling for time series via Schrödinger bridge** — Hamdouche, Henry-Labordère, Pham · 2026, Journal of Machine Learning Research (JMLR)
+- **Nonparametric Generative modeling for time series via Schrödinger bridge** — Hamdouche, Henry-Labordère, Pham · 2026, Journal of Machine Learning Research (JMLR)
 - **Learning generative dynamics with soft path-law constraints: a McKean–Vlasov FBSDE approach** — El Boustany, Mekkaoui, Hafsi, Alouadi, Pham · 2026, [arXiv:2605.08928](https://arxiv.org/abs/2605.08928)
