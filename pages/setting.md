@@ -2,8 +2,8 @@
 
 Modifie uniquement les nombres, puis clique sur « Commit changes ».
 
-- Logo X = 75
-- Logo CMAP = 75
+- Logo X = 80
+- Logo CMAP = 80
 - Photo = 250
 
 Pour chaque logo, choisis une hauteur de 24 à 140. La largeur s’adapte automatiquement.
