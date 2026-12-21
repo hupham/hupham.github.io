@@ -1,5 +1,11 @@
 # News & Highlights
 
+## M2 Probability and Finance ranked 3rd worldwide
+
+17 december 2026
+
+Our Master’s programme in Probability and Finance (Sorbonne Université & École polytechnique) climbed 11 places to rank 3rd worldwide, 1st in Europe  in the [Risk.net Quant Finance Master’s Guide 2027](https://www.risk.net/quantitative-finance/7965356/quant-finance-master%E2%80%99s-guide-2027).
+
 ## Launch of the AIDA-F Chair
 
 3 December 2026 · Grand Palais, Paris
