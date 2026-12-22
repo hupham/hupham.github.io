@@ -6,13 +6,15 @@
 
 Our Master’s programme in Probability and Finance (Sorbonne Université & École polytechnique) climbed 11 places to rank 3rd worldwide, 1st in Europe  in the [Risk.net Quant Finance Master’s Guide 2027](https://www.risk.net/quantitative-finance/7965356/quant-finance-master%E2%80%99s-guide-2027).
 
-## Launch of the AIDA-F Chair
+## Launch of the AIDA-F Research Chair
 
-3 December 2026 · Grand Palais, Paris
+3 December 2026 · Adopt AI · Grand Palais, Paris
 
-École polytechnique and Bank of America launched the AIDA-F research chair, *Artificial Intelligence and Market Data for Quantitative Finance*. The chair brings together researchers working on artificial intelligence, financial market data and quantitative finance.
+École polytechnique and Bank of America launched the AIDA-F research chair, *Artificial Intelligence and Market Data for Quantitative Finance*. I lead the chair at the Centre de Mathématiques Appliquées (CMAP).
 
-[Launch event](https://www.polytechnique.edu/actualites/lecole-polytechnique-et-bank-america-lancent-une-chaire-de-recherche-en-intelligence-artificielle-0) · [Research programme](https://portail.polytechnique.edu/aida_f/la-chaire/presentation)
+[Official announcement](https://www.polytechnique.edu/actualites/lecole-polytechnique-et-bank-america-lancent-une-chaire-de-recherche-en-intelligence-artificielle-0) · [Research programme](https://portail.polytechnique.edu/aida_f/la-chaire/presentation)
+
+> **Press coverage** · [Finascope interview](https://finascope.fr/strategie/la-finance-est-un-laboratoire-de-methodes-mathematiques-qui-pourraient-sappliquer-en-medecine/) (subscribers) · [Finyear](https://finyear.com/ecole-polytechnique-et-bank-of-america-lancent-la-chaire-ia-finance-aida-f/) · [Studyrama on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7534604368562651138/)
 
 ## President of the Bachelier Finance Society
 
