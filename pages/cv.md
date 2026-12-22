@@ -10,7 +10,7 @@ Professional experience
 
 2026: President of the Bachelier Finance Society
 
-2024: Full Professor at École Polytechnique since September 2024 (on secondment from University Paris Cité)
+2024: Full Professor at École Polytechnique (on secondment from University Paris Cité)
 
 2024: Vice-President of the [Bachelier Finance Society](https://www.bachelierfinance.org)
 
