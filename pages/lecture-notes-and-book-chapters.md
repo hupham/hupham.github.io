@@ -12,7 +12,7 @@
 
 @image 3
 
-- Dynamic programming for an investment/consumption problem in illiquid markets with regime-switching, 2015, Stochastic Analysis and Control in Honour of Jerzy Zabczyk, Banach Center Publications, vol. 105.
+- [Dynamic programming for an investment/consumption problem in illiquid markets with regime-switching](https://www.impan.pl/en/publishing-house/banach-center-publications/all/105/0/86437/dynamic-programming-for-an-investment-consumption-problem-in-illiquid-markets-with-regime-switching), 2015, With P. Gassiat and F. Gozzi. Stochastic Analysis. Special volume in honour of Jerzy Zabczyk, Banach Center Publications, vol. 105. [PDF](https://www.impan.pl/shop/en/publication/transaction/download/product/86437?download.pdf)
 
 - Large deviations in finance, 2010, Third SMAI European Summer School in Financial Mathematics. [PDF](https://drive.google.com/file/d/13SykK0gWPjB9uUEQnvv1YctbQrecn3RM/view?usp=sharing)
 
@@ -46,7 +46,9 @@
 
 @image 10
 
-- Quantization methods in filtering and applications to partially observed stochastic volatility models, 2005, The 7th Workshop on Stochastic Numerics, RIMS Kôkyûroku 1462, pp. 79–99, edited by S. Ogawa. [PDF](https://drive.google.com/file/d/1zKU1BxMk7alVcFAxCHqmdnOZNh-TWwA5/view?usp=sharing)
+- [Quantization methods in filtering and applications to partially observed stochastic volatility models](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1462-7.pdf), 2005, The 7th Workshop on Stochastic Numerics, [RIMS Kôkyûroku 1462](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/1462.html), pp. 79–99, edited by S. Ogawa. [PDF](https://drive.google.com/file/d/1zKU1BxMk7alVcFAxCHqmdnOZNh-TWwA5/view?usp=sharing)
+
+@image 12
 
 - [Optimal quantization methods and applications to numerical problems in finance](https://link.springer.com/chapter/10.1007/978-0-8176-8180-7_7), 2004, With G. Pagès and J. Printems. Handbook of Computational and Numerical Methods in Finance, edited by Z. Rachev, Birkhäuser. [PDF](https://drive.google.com/file/d/1zLDd8O58sOX22UXv7-nJcAfUq-R9uWCY/view?usp=sharing)
 
