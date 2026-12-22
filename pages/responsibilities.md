@@ -8,7 +8,9 @@ Vice president (2024-2025)
 
 @image 1
 
-[SIAM Journal on Control and Optimization](https://www.siam.org/publications/siam-journals/siam-journal-on-control-and-optimization/)(SICON), Editor in Chief (2024-)
+[SIAM Journal on Control and Optimization](https://www.siam.org/publications/siam-journals/siam-journal-on-control-and-optimization/) (SICON) 
+
+Editor in Chief (2024-)
 
 @image 2
 
