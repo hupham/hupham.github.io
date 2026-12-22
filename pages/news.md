@@ -36,7 +36,7 @@ I was invited to deliver the [Nelder Fellow Lectures](https://www.imperial.ac.uk
 
 ## Joining École Polytechnique
 
-2024
+September 2024
 
 I joined École Polytechnique as Full Professor of Applied Mathematics at the Centre de Mathématiques Appliquées (CMAP), after 25 years at Université Paris Cité (formerly Université Paris Diderot).
 
