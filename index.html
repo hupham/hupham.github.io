@@ -6222,7 +6222,7 @@ function courseView(a,s,md){
  const grid=add(s,'div','paths');title.after(grid)
  for(const [key,label] of links.slice(1)){
  const l=s.querySelector('li a[href="#'+key+'"]')
- if(l){const li=l.closest('li');l.textContent=key==='slides'?label:key.toUpperCase()+' · Courses in France';grid.append(l);li.remove()}
+ if(l){const li=l.closest('li');l.textContent=key==='slides'?label:key.toUpperCase()+' · Courses';grid.append(l);li.remove()}
  }
  s.querySelectorAll('ul').forEach(u=>{if(!u.children.length)u.remove()})
  return
