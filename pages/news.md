@@ -20,6 +20,24 @@ Our Master’s programme in Probability and Finance (Sorbonne Université & Éco
 
 [Bachelier Finance Society](https://www.bachelierfinance.org)
 
+## Keynote at ACM ICAIF 2025
+
+November 2025 · Singapore
+
+I gave a keynote at the [ACM International Conference on AI in Finance](https://icaif25.org/keynotes/) entitled *From stochastic control to generative AI: learning dynamics in quantitative finance*.
+
+## Nelder Fellow Lectures at Imperial College London
+
+May 2025 · London
+
+I was invited to deliver the [Nelder Fellow Lectures](https://www.imperial.ac.uk/events/192009/nelder-fellow-lectures-professor-huyen-pham/) at Imperial College London.
+
+## Joining École Polytechnique
+
+2024
+
+I joined École Polytechnique as Full Professor of Applied Mathematics at the Centre de Mathématiques Appliquées (CMAP), after 25 years at Université Paris Cité (formerly Université Paris Diderot).
+
 ## Editor-in-Chief of the SIAM Journal on Control and Optimization
 
 2024–present
