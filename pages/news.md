@@ -26,7 +26,7 @@ November 2025 · Singapore
 
 I gave a keynote at the [ACM International Conference on AI in Finance](https://icaif25.org/keynotes/) entitled *From stochastic control to generative AI: learning dynamics in quantitative finance*.
 
-## Nelder Fellow Lectures at Imperial College London
+## Nelder Fellow
 
 May 2025 · London
 
