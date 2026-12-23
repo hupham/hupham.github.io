@@ -8,6 +8,6 @@
 
 @image 2
 
-- [Imperfections de marches et methodes d'evaluation et couverture d'options.](http://www.crm.sns.it/media/main/catalogo_matematica.pdf) 1998, Appunti, Corsi della Scuola Normale Superiore.
+- [Imperfections de marches et methodes d'evaluation et couverture d'options.](https://zbmath.org/0956.91503) 1998, Appunti, Corsi della Scuola Normale Superiore.
 
 @image 3
