@@ -10,7 +10,7 @@ Keynote talk given at the [6th ACM International conference on AI in finance ICA
 
 [34th Jyväskylä Summer school](https://www.jyu.fi/en/study-with-us/summer-and-winter-schools/jyvaskyla-summer-school), [Lectures](https://users.jyu.fi/~geiss/workshops/ma1-2025/ma1.html), August 4-15, 2025
 
-[Nelder Fellow Lectures](https://www.imperial.ac.uk/events/192230/nelder-fellow-lectures-professor-huyen-pham-2/), Imperial College London, May 2025
+Nelder Fellow Lectures, Imperial College London, May 2025
 
 [Oxford-Berlin Summer School in Mathematics of Random Systems](https://www.randomsystems-cdt.ac.uk/oxford-berlin-summer-school-mathematics-random-systems), September 2024
 
@@ -38,16 +38,16 @@ Summer school on Stochastic control and related PDEs, Milano, June -July 2011.
 
 - Stochastic control and applications in finance,[[pdf]](https://drive.google.com/file/d/1pz57NlK9qToFSCyV7P-ZTP5j_ZSy3e7g/view?usp=sharing).
 
-Lectures given at the Autumn school on ``[Stochastic Control Problems for](http://www.ucam.ac.ma/pages/congres_seminaires/2010/AfficheASW.pdf) [FBSDEs and Applications'](http://www.ucam.ac.ma/pages/congres_seminaires/2010/AfficheASW.pdf)' Marrakech, December 1- 18, 2010, and at the [Academia Sinica, Taiwan](http://www.math.sinica.edu.tw/www/seminar/sem_e_his.jsp?year=2010), May 2010.
+Lectures given at the Autumn school on Stochastic Control Problems for FBSDEs and Applications Marrakech, December 1- 18, 2010, and at the Academia Sinica, Taiwan, May 2010.
 
 - Large deviations in finance,[[pdf]](https://drive.google.com/file/d/1YmYId8flPxEslulQW9Cdc8eQ-bxxv-N7/view?usp=sharing).
 
-Lectures given at the[third SMAI European school in Financial Mathematics](http://www.cmap.polytechnique.fr/%7Eeuroschoolmathfi10/), Paris, August 23-27, 2010.
+Lectures given at the third SMAI European school in Financial Mathematics, Paris, August 23-27, 2010.
 
-- Contrôle stochastique: un outil d'aide à la décision pour la gestion des risques,[[pdf]](https://docs.google.com/leaf?id=0BwiI-nyqtVlRZGJkODA3N2MtOGE2NC00ZDBjLWEzMmEtNDJlN2UzODZkNTQy&hl=en&authkey=CPjji8YH).
+- Contrôle stochastique: un outil d'aide à la décision pour la gestion des risques
 
-Conference given at the[award ceremony of the Acacademy of Sciences](http://smai.emath.fr/spip.php?article117&lang=fr), Collège de France, December 12, 2008.
+Conference given at the [award ceremony of the Academy of Sciences](https://smai.emath.fr/spip.php?article117&lang=fr), Collège de France, December 12, 2008.
 
-- Optimal Quantization methods in nonlinear filtering and applications to finance,[[pdf]](https://docs.google.com/leaf?id=0BwiI-nyqtVlROTBkMDM3YzMtZDEyNC00YjhjLWE0YTEtYzU0NmExYmYyMTk0&sort=name&layout=list&num=50).
+- Optimal Quantization methods in nonlinear filtering and applications to finance
 
-Talk given at the [Symposium on Optimal Quantization and Applications to Mathematical Finance](http://www.proba.jussieu.fr/~Symposium/), Paris, September 1-2, 2008.
+Talk given at the Symposium on Optimal Quantization and Applications to Mathematical Finance, Paris, September 1-2, 2008.
