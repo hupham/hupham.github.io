@@ -10,7 +10,7 @@ Keynote talk given at the [6th ACM International conference on AI in finance ICA
 
 [34th Jyväskylä Summer school](https://www.jyu.fi/en/study-with-us/summer-and-winter-schools/jyvaskyla-summer-school), [Lectures](https://users.jyu.fi/~geiss/workshops/ma1-2025/ma1.html), August 4-15, 2025
 
-Nelder Fellow Lectures, Imperial College London, May 2025
+[Nelder Fellow Lectures](https://www.imperial.ac.uk/events/192230/nelder-fellow-lectures-professor-huyen-pham-2/), Imperial College London, May 2025
 
 [Oxford-Berlin Summer School in Mathematics of Random Systems](https://www.randomsystems-cdt.ac.uk/oxford-berlin-summer-school-mathematics-random-systems), September 2024
 
