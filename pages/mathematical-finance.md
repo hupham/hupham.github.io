@@ -69,9 +69,8 @@ Mathematics, 2020, vol 8(11), [Special Issue Stochastic Optimization Methods in 
 | [Characterization of the optimal boundaries in reversible investments](http://arxiv.org/abs/1203.0895) | S. Federico and H. Pham | 2014 | *SIAM Journal on Control and Optimization* , *vol 52(4), 2180-2223.* |
 | [Explicit investment rules with time-to-build and uncertainty](http://hal.archives-ouvertes.fr/hal-00997994) | R. Aid, S. Federico, H. Pham and B. Villeneuve | 2015 | *Journal of Economic Dynamics and Control, vol 51, 240-256* |
 | [An optimal trading problem in intraday electricity markets](https://hal.archives-ouvertes.fr/hal-01104829) | R. Aid, P. Gruet and H. Pham | 2016 | *Mathematics and Financial Economics* , *vol 10(1), 49-85* |
-| [The coordination of centralised and distributed generation](https://hal.archives-ouvertes.fr/hal-01517165) | R. Aid, M. Basei and H. Pham | 2017 | *Mathematical methods of Operation Research* , to appear |
 
-[A McKean-Vlasov approach to distributed electricity generation development](https://arxiv.org/abs/1705.01302) (with R. Aid, M. Basei)
+[A McKean-Vlasov approach to distributed electricity generation development](https://doi.org/10.1007/s00186-019-00692-8) (with R. Aid, M. Basei)
 
 Mathematical Methods of Operations Research, 2020, vol 91, pp. 269–310,
 
