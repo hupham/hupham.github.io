@@ -4,6 +4,8 @@
 
 @image 1
 
+- [Discrete-Time Portfolio Optimization under Maximum Drawdown Constraint with Partial Information and Deep Learning Resolution](https://doi.org/10.1007/978-3-030-98519-6_5), 2022, With C. De Franco and J. Nicolle. Stochastic Analysis, Filtering, and Stochastic Optimizations, Springer, edited by G. Yin and T. Zariphopoulou. [PDF](https://arxiv.org/pdf/2010.15779)
+
 - [Linear-Quadratic McKean-Vlasov Stochastic Differential Games](https://link.springer.com/chapter/10.1007/978-3-030-25498-8_19), 2019, With E. Miller. Modeling, Stochastic Control, Optimization, and Applications, Springer, edited by G. Yin and Q. Zhang, pp. 451–481.
 
 @image 2
@@ -13,6 +15,8 @@
 @image 3
 
 - [Dynamic programming for an investment/consumption problem in illiquid markets with regime-switching](https://www.impan.pl/en/publishing-house/banach-center-publications/all/105/0/86437/dynamic-programming-for-an-investment-consumption-problem-in-illiquid-markets-with-regime-switching), 2015, With P. Gassiat and F. Gozzi. Stochastic Analysis. Special volume in honour of Jerzy Zabczyk, Banach Center Publications, vol. 105. [PDF](https://www.impan.pl/shop/en/publication/transaction/download/product/86437?download.pdf)
+
+- [Swing Options Valuation: A BSDE with Constrained Jumps Approach](https://doi.org/10.1007/978-3-642-25746-9_12), 2012, With M. Bernhart, P. Tankov and X. Warin. Numerical Methods in Finance, Springer Proceedings in Mathematics, vol. 12, pp. 379–400.
 
 - Large deviations in finance, 2010, Third SMAI European Summer School in Financial Mathematics. [PDF](https://drive.google.com/file/d/13SykK0gWPjB9uUEQnvv1YctbQrecn3RM/view?usp=sharing)
 
