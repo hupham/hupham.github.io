@@ -144,7 +144,7 @@ Mathematics of Computation, 2020, vol 89(324), pp. 1547-1580
 
 Mathematics, 2020, vol 8(11), [Special Issue Stochastic Optimization Methods in Economics, Finance and Insurance](https://www.mdpi.com/journal/mathematics/special_issues/stochastic_optimization), [https://doi.org/10.3390/math8111915](https://doi.org/10.3390/math8111915)
 
-- [A McKean-Vlasov approach to distributed electricity generation development](https://arxiv.org/abs/1705.01302) (with R. Aid, M. Basei)
+- [A McKean-Vlasov approach to distributed electricity generation development](https://doi.org/10.1007/s00186-019-00692-8) (with R. Aid, M. Basei)
 
 Mathematical Methods of Operations Research, 2020, vol 91, pp. 269–310,
 
