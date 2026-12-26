@@ -6,6 +6,8 @@
 
 - [Discrete-Time Portfolio Optimization under Maximum Drawdown Constraint with Partial Information and Deep Learning Resolution](https://doi.org/10.1007/978-3-030-98519-6_5), 2022, With C. De Franco and J. Nicolle. Stochastic Analysis, Filtering, and Stochastic Optimizations, Springer, edited by G. Yin and T. Zariphopoulou. [PDF](https://arxiv.org/pdf/2010.15779)
 
+@image 13
+
 - [Linear-Quadratic McKean-Vlasov Stochastic Differential Games](https://link.springer.com/chapter/10.1007/978-3-030-25498-8_19), 2019, With E. Miller. Modeling, Stochastic Control, Optimization, and Applications, Springer, edited by G. Yin and Q. Zhang, pp. 451–481.
 
 @image 2
