@@ -18,6 +18,8 @@
 
 - [Dynamic programming for an investment/consumption problem in illiquid markets with regime-switching](https://www.impan.pl/en/publishing-house/banach-center-publications/all/105/0/86437/dynamic-programming-for-an-investment-consumption-problem-in-illiquid-markets-with-regime-switching), 2015, With P. Gassiat and F. Gozzi. Stochastic Analysis. Special volume in honour of Jerzy Zabczyk, Banach Center Publications, vol. 105. [PDF](https://www.impan.pl/shop/en/publication/transaction/download/product/86437?download.pdf)
 
+@image 15
+
 - [Swing Options Valuation: A BSDE with Constrained Jumps Approach](https://doi.org/10.1007/978-3-642-25746-9_12), 2012, With M. Bernhart, P. Tankov and X. Warin. Numerical Methods in Finance, Springer Proceedings in Mathematics, vol. 12, pp. 379–400.
 
 @image 14
