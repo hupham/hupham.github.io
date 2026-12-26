@@ -20,6 +20,8 @@
 
 - [Swing Options Valuation: A BSDE with Constrained Jumps Approach](https://doi.org/10.1007/978-3-642-25746-9_12), 2012, With M. Bernhart, P. Tankov and X. Warin. Numerical Methods in Finance, Springer Proceedings in Mathematics, vol. 12, pp. 379–400.
 
+@image 14
+
 - Large deviations in finance, 2010, Third SMAI European Summer School in Financial Mathematics. [PDF](https://drive.google.com/file/d/13SykK0gWPjB9uUEQnvv1YctbQrecn3RM/view?usp=sharing)
 
 - Investment/consumption choice in illiquid markets with random trading times, 2009, Financial Modelling, Radon Series on Computational and Applied Mathematics, vol. 8. [PDF](https://drive.google.com/file/d/16Jl9tqV3sWHWy8ms01ZAgHRQoh6gd6B2/view?usp=sharing)
