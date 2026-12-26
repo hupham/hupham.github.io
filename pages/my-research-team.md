@@ -14,7 +14,7 @@ Current PhD students
 
 - [Alexandre ALOUADI](https://www.linkedin.com/in/alexandre-alouadi/) (Thèse CIFRE, BNPP, co-supervised with S. COSTE), since nov. 2024: Generative modeling for financial time series
 
-- Yun-Ithry GAMRANI (Biggie Group, co-supervised with R. AID), since nov. 2024: Stochastic modeling of mix and programmatic marketing
+- [Yun-Ithry GAMRANI](https://theses.fr/s406013) (Biggie Group, co-supervised with R. AID), since nov. 2024: Stochastic modeling of mix and programmatic marketing
 
 - [Maxime LATYPOV](https://fd-math.pages.centralesupelec.fr/members/latypov.maxime.html) (co-supervised with G. GUO), since oct. 2024: Mean-field game with minimal time and applications
 
