@@ -12,17 +12,17 @@ Current Postdoc
 
 Current PhD students
 
-- Alexandre ALOUADI (Thèse CIFRE, BNPP, co-supervised with S. COSTE), since nov. 2024: Generative modeling for financial time series
+- [Alexandre ALOUADI](https://www.linkedin.com/in/alexandre-alouadi/) (Thèse CIFRE, BNPP, co-supervised with S. COSTE), since nov. 2024: Generative modeling for financial time series
 
 - Yun-Ithry GAMRANI (Biggie Group, co-supervised with R. AID), since nov. 2024: Stochastic modeling of mix and programmatic marketing
 
-- Maxime LATYPOV (co-supervised with G. GUO), since oct. 2024: Mean-field game with minimal time and applications
+- [Maxime LATYPOV](https://fd-math.pages.centralesupelec.fr/members/latypov.maxime.html) (co-supervised with G. GUO), since oct. 2024: Mean-field game with minimal time and applications
 
 - [Samy MEKKAOUI](https://samymekk.github.io) (co-supervised with I. KHARROUBI), since dec. 2024: Modeling and control of complex systems with heterogeneous interactions
 
-- Davide ZANNI (co-supervised with S. De MARCO), since oct. 2024: Generative modeling for jump-diffusion processes
+- [Davide ZANNI](https://fr.linkedin.com/in/davide-zanni-00a5282a4) (co-supervised with S. De MARCO), since oct. 2024: Generative modeling for jump-diffusion processes
 
-- Fares DRIDI (Thèse CIFRE, Horizon Trading, co-supervised with C.A. Lehalle), since jan. 2026: Optimal execution strategies leveraging machine learning-driven smart order routing
+- [Fares DRIDI](https://theses.fr/s431735) (Thèse CIFRE, Horizon Trading, co-supervised with C.A. Lehalle), since jan. 2026: Optimal execution strategies leveraging machine learning-driven smart order routing
 
 Visiting PhD Students
 
