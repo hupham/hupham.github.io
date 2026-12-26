@@ -94,7 +94,7 @@ Currently, Senior OCIO Advisor Amundi
 
 Currently, Professor, ENSAE
 
-- [Idris KHARROUBI](https://www.lpsm.paris//pageperso/kharroubii/) (2009): EDS rétrogrades et contrôle stochastique séquentiel en temps continu en finance
+- [Idris KHARROUBI](https://www.lpsm.paris/users/kharroubii/index) (2009): EDS rétrogrades et contrôle stochastique séquentiel en temps continu en finance
 
 Currently, Professor at Sorbonne University (P6)
 
@@ -102,9 +102,9 @@ Currently, Professor at Sorbonne University (P6)
 
 Currently, Head of Power Markets Forecast, TotalEnergies
 
-- [Paul GASSIAT](https://www.ceremade.dauphine.fr/~gassiat/) (2011): Modélisation du risque de liquidité et méthodes de quantification appliqués au contrôle stochastique séquentiel
+- [Paul GASSIAT](https://perso.math.u-pem.fr/pgassiat/) (2011): Modélisation du risque de liquidité et méthodes de quantification appliqués au contrôle stochastique séquentiel
 
-Currently, Professor at Gustave Eiffel
+Currently, Professor at Université Gustave Eiffel
 
 - [Fabien GUILBAUD](https://www.linkedin.com/in/fabienguilbaud/)(2013): Optimal control in limit order books
 
@@ -174,6 +174,6 @@ Currently CTO Summer intern at Bloomberg, New York.
 
 Currently Quantitative researcher at Qube RT, Paris
 
-- [Anna DE CRESCENZO](https://www.researchgate.net/profile/Anna-De-Crescenzo/research)(2025): Heterogeneous mean-field systems
+- [Anna DE CRESCENZO](https://sites.google.com/view/annadecrescenzo/home) (2025): Heterogeneous mean-field systems
 
 Currently Post-doc at ETH Zurich
